@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Clip Depth Explained — the Third Measurement Nobody Takes">
+<rect width="1200" height="675" fill="#14181d"/>
+<circle cx="1036" cy="90" r="260" fill="#c0c8d0" opacity="0.22"/>
+<circle cx="1120" cy="620" r="200" fill="#c0c8d0" opacity="0.16"/>
+<rect x="0" y="0" width="1200" height="14" fill="#c0c8d0"/>
+<rect x="70" y="86" width="120" height="8" fill="#c0c8d0"/>
+<text x="70" y="150" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="5" fill="#c0c8d0">OEM CENTER CAPS</text>
+<text x="70" y="216" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="800" fill="#ffffff"><tspan x="70" dy="0">CLIP DEPTH EXPLAINED —</tspan><tspan x="70" dy="84">THE THIRD MEASUREMENT</tspan><tspan x="70" dy="84">NOBODY TAKES</tspan></text>
+<text x="70" y="610" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.85">READ THE POST →</text>
+</svg>
