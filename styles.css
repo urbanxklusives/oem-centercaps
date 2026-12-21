@@ -379,3 +379,35 @@ html[data-theme="light"] figure.posthero figcaption a{color:#0b5cad}
 .vidtile .vlabel{padding:10px 12px}
 .vidtile .vlabel strong{display:block;color:#fff;font-size:.95rem}
 .vidtile .vlabel span{display:block;color:#cfcfcf;font-size:.85rem;margin-top:4px}
+
+/* ===== Dec 20 viewport fixes: brand grid (IG inline), nav fit, FAB clearance ===== */
+.brand{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"logo title ig" "logo tag ig";align-items:center;column-gap:12px}
+.brandlogo{float:none;grid-area:logo;margin:0}
+.brand .logo{grid-area:title;min-width:0}
+.brand .tag{grid-area:tag;min-width:0}
+header .iglink{float:none;grid-area:ig;margin:0;align-self:center}
+body{padding-bottom:88px}
+nav ul{margin:0}
+@media(min-width:1024px){
+  header .wrap,.topbar .wrap{max-width:1240px}
+}
+@media(min-width:1100px){
+  nav ul{flex-wrap:nowrap}
+  nav li{flex:none}
+  nav a{white-space:nowrap;padding:8px 11px;font-size:.92rem}
+}
+@media(max-width:640px){
+  .brand{padding:14px 0 4px;column-gap:10px}
+  .brandlogo{width:40px;height:40px}
+  .brand .logo{font-size:1.18rem}
+  .brand .tag{font-size:.82rem}
+  header .iglink svg{width:28px;height:28px}
+  nav{padding:8px 0 12px}
+  nav ul{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+  nav ul::-webkit-scrollbar{display:none}
+  nav li{flex:none}
+  nav a{white-space:nowrap;padding:7px 11px;font-size:.9rem}
+  .hero{padding-bottom:28px}
+  .wafloat{right:12px;bottom:12px;padding:9px}
+  .wafloat svg{width:22px;height:22px}
+}
